@@ -1,0 +1,13 @@
+﻿© 2027 Eng. Mohammad AlAsfar
+All Rights Reserved.
+Free for personal and commercial use.
+Source code is proprietary.
+
+This permission covers running the distributed Nour Slider application for personal and commercial purposes at no charge. It does not grant rights to the source code, modification or redistribution. All other rights are reserved.
+
+© 2027 م. محمد الأصفر
+جميع الحقوق محفوظة.
+التطبيق متاح مجاناً للاستخدام الشخصي والتجاري.
+الكود المصدري مملوك حصرياً للمطوّر.
+
+يمكن استخدام النسخة التنفيذية من Nour Slider مجاناً للأغراض الشخصية والتجارية. لا يمنح هذا الإذن حقوقاً في الكود المصدري أو حق التعديل أو إعادة التوزيع. جميع الحقوق الأخرى محفوظة.
