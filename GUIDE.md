@@ -1,6 +1,6 @@
 ﻿# Nour Slider user guide
 
-[Project home](README.md) · [الدليل العربي](GUIDE.ar.md) · **v3.4.0**
+[Project home](README.md) · [الدليل العربي](GUIDE.ar.md) · **v3.4.1**
 
 ## Install or upgrade
 
@@ -19,7 +19,7 @@ The default installation folder is `%LOCALAPPDATA%\Programs\Nour Slider`. If you
 ## Control one display or several
 
 1. Click the sun icon in the notification area to open Settings. You may need to expand the hidden icons. Use **العربية** to switch languages.
-2. Select your monitor under **Controls**. The model and current brightness appear here. Drag the horizontal slider to adjust brightness. Launching the application again opens the existing settings window. Click **Refresh** after reconnecting a display.
+2. Select your monitor under **Controls**. The model and current brightness appear here. Drag the horizontal slider or click the percentage to type a whole number from **1 to 100**. Press **Enter** to apply or **Esc** to cancel. Fractions and values outside the range are rejected. Launching the application again opens the existing settings window. Click **Refresh** after reconnecting a display.
 3. For multi-monitor brightness control, enable **Sync brightness across supported displays**. Your next adjustment sends the same percentage to each compatible monitor. Identical percentages can look different across models.
 4. Click **Done** to keep the app running in the tray. Open Action Center with **Win + A**. Click the sun above the bar to reopen Settings.
 
@@ -89,10 +89,10 @@ Optional automatic checks run every 1, 7 or 30 days while the app is running. Up
 
 Before closing the app, the helper verifies the update manifest using the embedded public key and compares SHA-256 file digests. It keeps a `.bak` beside each replaced file and attempts to restore the previous version if the replacement or launch fails. The portable filename stays the same to keep shortcuts working. Check the version inside Settings after restart.
 
-To check a manual download, run this command in PowerShell in the download folder. Adjust the filename if necessary. Compare the result with the matching line in [SHA256SUMS.txt](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/SHA256SUMS.txt). If they differ, do not run the file. A checksum alone cannot verify the publisher.
+To check a manual download, run this command in PowerShell in the download folder. Adjust the filename if necessary. Compare the result with the matching line in [SHA256SUMS.txt](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/SHA256SUMS.txt). If they differ, do not run the file. A checksum alone cannot verify the publisher.
 
 ```powershell
-Get-FileHash -LiteralPath ".\Nour-Slider-v3.4.0-Setup.exe" -Algorithm SHA256
+Get-FileHash -LiteralPath ".\Nour-Slider-v3.4.1-Setup.exe" -Algorithm SHA256
 ```
 
 ## Troubleshooting

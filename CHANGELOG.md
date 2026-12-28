@@ -2,6 +2,12 @@
 
 [English](README.md) · [العربية](README.ar.md)
 
+## v3.4.1
+
+Click the brightness percentage in **Settings → Controls**, enter a whole number from **1 to 100** and press **Enter** to apply or **Esc** to cancel. Decimals and out-of-range values are rejected.
+
+اضغط على نسبة السطوع في **الإعدادات ← التحكم** واكتب عدداً صحيحاً من **1 إلى 100** ثم اضغط **Enter** للتطبيق أو **Esc** للإلغاء. لا تُقبل الكسور أو القيم خارج النطاق.
+
 ## v3.4.0
 
 - Adjust brightness directly from Settings. Reopening Nour Slider brings the existing window forward.

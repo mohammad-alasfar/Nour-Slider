@@ -6,9 +6,9 @@
 
 **Change your external monitor’s brightness without leaving your work.** Press **Win + A** on Windows 10 and drag the brightness bar beside Action Center. For a smaller adjustment, scroll over the sun icon by the clock or use a keyboard shortcut.
 
-[**Download Setup**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Setup.exe) &nbsp; | &nbsp; [**Download Portable**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Portable.exe) &nbsp; | &nbsp; [All releases](https://github.com/mohammad-alasfar/Nour-Slider/releases)
+[**Download Setup**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Setup.exe) &nbsp; | &nbsp; [**Download Portable**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Portable.exe) &nbsp; | &nbsp; [All releases](https://github.com/mohammad-alasfar/Nour-Slider/releases)
 
-**v3.4.0** &nbsp; / &nbsp; Windows 10 x86 and x64 &nbsp; / &nbsp; English and Arabic &nbsp; / &nbsp; Free for personal and commercial use
+**v3.4.1** &nbsp; / &nbsp; Windows 10 x86 and x64 &nbsp; / &nbsp; English and Arabic &nbsp; / &nbsp; Free for personal and commercial use
 
 ![Nour Slider at 40 percent beside the Windows 10 Action Center](images/en-action.png)
 
@@ -18,15 +18,15 @@
 
 | Download | Best for | Getting started |
 | --- | --- | --- |
-| [Setup](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Setup.exe) | A regular installation | Choose the language, folder, shortcuts and whether to start with Windows. |
-| [Portable](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Portable.exe) | Trying Nour Slider without installing | Save it in a writable folder and run it. Settings are saved in your Windows profile. |
+| [Setup](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Setup.exe) | A regular installation | Choose the language, folder, shortcuts and whether to start with Windows. |
+| [Portable](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Portable.exe) | Trying Nour Slider without installing | Save it in a writable folder and run it. Settings are saved in your Windows profile. |
 
-Both downloads work on x86 and x64. Pick one. You can also get the [offline package with both editions and the illustrated guides](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0.zip).
+Both downloads work on x86 and x64. Pick one. You can also get the [offline package with both editions and the illustrated guides](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1.zip).
 
 ## Your first adjustment
 
 1. Enable **DDC/CI** in the external monitor’s own menu if needed. Open Nour Slider and select a monitor under **Controls**.
-2. Drag the horizontal slider. Turn on **Sync brightness across supported displays** if you want to send the same percentage to several monitors.
+2. Drag the horizontal slider or click the percentage, enter a whole number from **1 to 100** and press **Enter**. Turn on **Sync brightness across supported displays** if you want to send the same percentage to several monitors.
 3. Click **Done**. Hover over the sun by the clock and scroll, or press **Ctrl + Alt + ↑** or **Ctrl + Alt + ↓**. The default step is five percentage points.
 
 | Select a monitor and adjust brightness | Set different levels for morning and evening |
@@ -59,7 +59,7 @@ Open **Updates → Check for updates** to check stable GitHub Releases. Automati
 
 Brightness control works offline. Update checks contact GitHub. Display names, preferences and the local diagnostic log stay on your PC. [Update and privacy details](GUIDE.md#updates)
 
-The Windows executables are unsigned. The update signature is separate from Windows publisher verification. For a manual download, compare the SHA-256 digest with [SHA256SUMS.txt](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/SHA256SUMS.txt) before running it.
+The Windows executables are unsigned. The update signature is separate from Windows publisher verification. For a manual download, compare the SHA-256 digest with [SHA256SUMS.txt](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/SHA256SUMS.txt) before running it.
 
 ## License
 

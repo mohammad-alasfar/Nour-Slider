@@ -6,9 +6,9 @@
 
 **غيّر سطوع شاشتك الخارجية وأنت تتابع عملك.** اضغط **Win + A** في ويندوز 10 واسحب شريط السطوع بجانب مركز الإشعارات. ولتعديل السطوع بخطوات صغيرة، حرّك عجلة الماوس فوق أيقونة الشمس بجوار الساعة أو استخدم اختصارات لوحة المفاتيح.
 
-[**تنزيل المثبّت**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Setup.exe) &nbsp; | &nbsp; [**تنزيل النسخة المحمولة**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Portable.exe) &nbsp; | &nbsp; [جميع الإصدارات](https://github.com/mohammad-alasfar/Nour-Slider/releases)
+[**تنزيل المثبّت**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Setup.exe) &nbsp; | &nbsp; [**تنزيل النسخة المحمولة**](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Portable.exe) &nbsp; | &nbsp; [جميع الإصدارات](https://github.com/mohammad-alasfar/Nour-Slider/releases)
 
-**v3.4.0** &nbsp; / &nbsp; ويندوز 10 بنواتي 32 و64 بت &nbsp; / &nbsp; العربية والإنجليزية &nbsp; / &nbsp; مجاني للاستخدام الشخصي والتجاري
+**v3.4.1** &nbsp; / &nbsp; ويندوز 10 بنواتي 32 و64 بت &nbsp; / &nbsp; العربية والإنجليزية &nbsp; / &nbsp; مجاني للاستخدام الشخصي والتجاري
 
 ![شريط السطوع مضبوط على 40 بالمئة بجانب مركز الإشعارات](images/ar-action.png)
 
@@ -18,15 +18,15 @@
 
 | النسخة | متى تختارها؟ | طريقة البدء |
 | --- | --- | --- |
-| [المثبّت](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Setup.exe) | للاستخدام اليومي | اختر اللغة ومكان التثبيت والاختصارات وإمكانية التشغيل مع ويندوز. |
-| [المحمولة](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0-Portable.exe) | للتجربة من دون تثبيت | احفظ الملف في مجلد قابل للكتابة وشغّله. تُحفظ التفضيلات في حسابك على ويندوز. |
+| [المثبّت](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Setup.exe) | للاستخدام اليومي | اختر اللغة ومكان التثبيت والاختصارات وإمكانية التشغيل مع ويندوز. |
+| [المحمولة](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1-Portable.exe) | للتجربة من دون تثبيت | احفظ الملف في مجلد قابل للكتابة وشغّله. تُحفظ التفضيلات في حسابك على ويندوز. |
 
-اختر نسخة واحدة. يدعم الملفان نواتي 32 و64 بت. يمكنك أيضاً [تنزيل حزمة تضم النسختين والدليل المصوّر باللغتين](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/Nour-Slider-v3.4.0.zip).
+اختر نسخة واحدة. يدعم الملفان نواتي 32 و64 بت. يمكنك أيضاً [تنزيل حزمة تضم النسختين والدليل المصوّر باللغتين](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/Nour-Slider-v3.4.1.zip).
 
 ## جرّب أول تعديل للسطوع
 
 1. فعّل **DDC/CI** من قائمة الشاشة الخارجية إذا لزم الأمر. افتح التطبيق واختر الشاشة من تبويب **التحكم**.
-2. اسحب الشريط الأفقي. لتطبيق النسبة نفسها على أكثر من شاشة، فعّل **مزامنة سطوع الشاشات المدعومة**.
+2. اسحب الشريط الأفقي أو اضغط على نسبة السطوع وأدخل عدداً صحيحاً من **1 إلى 100** ثم اضغط **Enter**. لتطبيق النسبة نفسها على أكثر من شاشة، فعّل **مزامنة سطوع الشاشات المدعومة**.
 3. اضغط **تم** ثم حرّك عجلة الماوس فوق أيقونة الشمس بجوار الساعة. يمكنك أيضاً استخدام **Ctrl + Alt + ↑** أو **Ctrl + Alt + ↓**. مقدار التغيير الافتراضي خمس نقاط مئوية.
 
 | اختيار الشاشة والتحكم بالسطوع | تحديد سطوع الصباح والمساء |
@@ -59,7 +59,7 @@
 
 التحكم بالسطوع يعمل دون إنترنت. يتصل فحص التحديثات بخدمة GitHub، وتبقى أسماء الشاشات والتفضيلات والسجل التقني على جهازك. [تفاصيل التحديث والخصوصية](GUIDE.ar.md#updates)
 
-الملفات التنفيذية لا تحمل توقيع ناشر معتمداً من ويندوز. توقيع بيانات التحديث منفصل عن توثيق الناشر. للتنزيل اليدوي، قارن بصمة الملف مع [SHA256SUMS.txt](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.0/SHA256SUMS.txt) قبل تشغيله.
+الملفات التنفيذية لا تحمل توقيع ناشر معتمداً من ويندوز. توقيع بيانات التحديث منفصل عن توثيق الناشر. للتنزيل اليدوي، قارن بصمة الملف مع [SHA256SUMS.txt](https://github.com/mohammad-alasfar/Nour-Slider/releases/download/v3.4.1/SHA256SUMS.txt) قبل تشغيله.
 
 ## حقوق الملكية وشروط الاستخدام
 
